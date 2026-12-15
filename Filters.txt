@@ -322,7 +322,6 @@ royalmail.com###flmntChatbot
 ||googleadservices.com^$important
 ||adservice.google.com^$important
 @@||play.google.com/log?format=json&hasfast=true&authuser=0$domain=store.google.com,important
-@@||dns.google^$important
 @@||store.google.com
 @@||patient-services.co.uk^$important
 @@||cdn-gl.imrworldwide.com^$important
@@ -381,15 +380,7 @@ belfastlive.co.uk###article-body > div.HtmlEmbed_container__x6svQ.HtmlEmbed_prom
 belfastlive.co.uk##script:nth-child(n)
 belfastlive.co.uk##div.SkipToMainContent_skip-to-main-wrapper__cRbP1:nth-child(n)
 belfastlive.co.uk##.sticky:nth-child(n)
-@@||redditmedia.com^$important,app=com.reddit.infinity
-@@||reddit.com^$important,app=com.reddit.infinity
 @@||oauth.reddit.com^$important
-@@||i.redd.it^$important,app=com.reddit.infinity
-@@||v.redd.it^$important,app=com.reddit.infinity
-@@||a.thumbs.redditmedia.com^$important,app=com.reddit.infinity
-@@||styles.redditmedia.com^$important,app=com.reddit.infinity
-@@||external-preview.redd.it^$important,app=com.reddit.infinity
-@@||preview.redd.it^$important,app=com.reddit.infinity
 @@||play.google.com/log?format=json&hasfast=true&authuser=0$domain=pay.google.com
 @@||google.com/pay
 @@||ondevicesafety-pa.googleapis.com^$important,app=com.google.android.as.oss
