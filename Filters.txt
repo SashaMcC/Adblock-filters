@@ -394,4 +394,3 @@ belfastlive.co.uk##.sticky:nth-child(n)
 ||fb.content-loader.com/vendor.js$domain=belfastlive.co.uk,important
 ||kaching.eu.com^
 ||aswpsdkus.com^$important
-||7.stg.html-load.com^$important,app=com.android.chrome
